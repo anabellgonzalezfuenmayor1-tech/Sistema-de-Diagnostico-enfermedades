@@ -1,0 +1,16 @@
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\bin\Debug\net10.0-windows\proyectoDiagnostico.exe
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\bin\Debug\net10.0-windows\proyectoDiagnostico.deps.json
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\bin\Debug\net10.0-windows\proyectoDiagnostico.runtimeconfig.json
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\bin\Debug\net10.0-windows\proyectoDiagnostico.dll
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\bin\Debug\net10.0-windows\proyectoDiagnostico.pdb
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\proyectoDiagnostico.Form1.resources
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\proyectoDiagnostico.csproj.GenerateResource.cache
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\proyectoDiagnostico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\proyectoDiagnostico.AssemblyInfoInputs.cache
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\proyectoDiagnostico.AssemblyInfo.cs
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\proyectoDiagnostico.csproj.CoreCompileInputs.cache
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\proyectoDiagnostico.dll
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\refint\proyectoDiagnostico.dll
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\proyectoDiagnostico.pdb
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\proyectoDiagnostico.genruntimeconfig.cache
+C:\Users\Ana\source\repos\proyectoDiagnostico\proyectoDiagnostico\obj\Debug\net10.0-windows\ref\proyectoDiagnostico.dll
